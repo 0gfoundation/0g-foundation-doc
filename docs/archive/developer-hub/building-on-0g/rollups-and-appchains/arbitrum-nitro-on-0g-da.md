@@ -52,7 +52,7 @@ For detailed setup instructions and configuration:
 ## Support
 
 - **Technical Issues** → [GitHub Issues](https://github.com/0gfoundation/nitro/issues)
-- **Community Support** → [Discord](https://discord.gg/0glabs)
+- **Community Support** → [Discord](https://discord.gg/Mc6WUTe9Y8)
 
 ---
 

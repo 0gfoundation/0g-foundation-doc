@@ -188,7 +188,7 @@ const config: Config = {
         sameAs: [
           'https://x.com/0g_labs',
           'https://github.com/0gfoundation',
-          'https://discord.gg/0glabs',
+          'https://discord.gg/Mc6WUTe9Y8',
           'https://t.me/zgcommunity',
         ],
         description: `${SITE_ONE_LINER} The native token ticker is 0G.`,
@@ -279,7 +279,7 @@ const config: Config = {
         {
           title: 'Community',
           items: [
-            { label: 'Discord', href: 'https://discord.gg/0glabs' },
+            { label: 'Discord', href: 'https://discord.gg/Mc6WUTe9Y8' },
             { label: 'Telegram', href: 'https://t.me/zgcommunity' },
             { label: 'X (Twitter)', href: 'https://x.com/0g_labs' },
             { label: 'GitHub', href: 'https://github.com/0gfoundation' },

@@ -52,4 +52,4 @@ Explore our growing ecosystem of DeAI applications in the [awesome-0g](https://g
 
 ---
 
-Ready to build? Pick a service above and start in minutes, or [join our Discord](https://discord.gg/0gLabs) for help.
+Ready to build? Pick a service above and start in minutes, or [join our Discord](https://discord.gg/Mc6WUTe9Y8) for help.

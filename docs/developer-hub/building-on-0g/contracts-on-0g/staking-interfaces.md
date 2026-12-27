@@ -631,4 +631,4 @@ validator.undelegate{value: fee * 1 gwei}(recipient, shares);
 
 ---
 
-Need help? Join our [Discord](https://discord.gg/0glabs) for developer support.
+Need help? Join our [Discord](https://discord.gg/Mc6WUTe9Y8) for developer support.

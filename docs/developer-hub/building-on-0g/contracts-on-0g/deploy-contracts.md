@@ -350,4 +350,4 @@ Try alternative endpoints:
 
 ---
 
-Need help? Join our [Discord](https://discord.gg/0glabs) for developer support.
+Need help? Join our [Discord](https://discord.gg/Mc6WUTe9Y8) for developer support.

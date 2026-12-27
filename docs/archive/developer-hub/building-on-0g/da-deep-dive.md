@@ -160,4 +160,4 @@ See [here](/archive/run-a-node/da-node) for instructions to become DA signer and
 
 ---
 
-*Ready to dive deeper into 0G DA? Join our [Discord](https://discord.gg/0glabs) for technical discussions.*
+*Ready to dive deeper into 0G DA? Join our [Discord](https://discord.gg/Mc6WUTe9Y8) for technical discussions.*

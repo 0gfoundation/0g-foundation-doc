@@ -388,7 +388,7 @@ docker run -d --name 0g-da-retriever -p 34005:34005 0g-da-retriever
 ## Next Steps
 
 - **Integration Examples** → [DA Examples Repository](https://github.com/0gfoundation/0g-da-example-rust)
-- **Join Community** → [Discord](https://discord.gg/0glabs) for support
+- **Join Community** → [Discord](https://discord.gg/Mc6WUTe9Y8) for support
 - **Run a DA Node** → [DA Node Guide](/archive/run-a-node/da-node)
 
 ---

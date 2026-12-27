@@ -33,6 +33,6 @@ We are building toward a world where:
 
 Whether you call the API, build in the 0G App, deploy contracts or run a node, there is a place for you.
 
-- [Discord](https://discord.gg/0gLabs)
+- [Discord](https://discord.gg/Mc6WUTe9Y8)
 - [X (Twitter)](https://x.com/0g_Labs)
 - [GitHub](https://github.com/0gfoundation/0g-foundation-doc)

@@ -124,5 +124,5 @@ The automatic settlement engine handles payments. If issues occur:
 </details>
 
 ## Next Steps
-- **Join Community** → [Discord](https://discord.gg/0glabs) for support
+- **Join Community** → [Discord](https://discord.gg/Mc6WUTe9Y8) for support
 - **Explore Inference** → [Inference Documentation](./inference) for integration details

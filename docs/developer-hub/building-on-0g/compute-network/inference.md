@@ -1029,4 +1029,4 @@ pnpm add @0gfoundation/0g-compute-ts-sdk -g
 
 ---
 
-*Questions? Join our [Discord](https://discord.gg/0glabs) for support.*
+*Questions? Join our [Discord](https://discord.gg/Mc6WUTe9Y8) for support.*

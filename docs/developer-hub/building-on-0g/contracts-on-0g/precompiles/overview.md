@@ -46,4 +46,4 @@ Wrapped version of native 0G token for DeFi compatibility.
 
 ---
 
-Questions? Get help in our [Discord](https://discord.gg/0glabs) #dev-support channel.
+Questions? Get help in our [Discord](https://discord.gg/Mc6WUTe9Y8) #dev-support channel.
