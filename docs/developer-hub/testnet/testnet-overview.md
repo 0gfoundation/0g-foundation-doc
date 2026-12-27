@@ -145,4 +145,4 @@ This endpoint is for development purposes and should not be used in production a
 ## Faucet
 - Use the [official Faucet](https://faucet.0g.ai) or the [Google Cloud Faucet](https://cloud.google.com/application/web3/faucet/0g/galileo) to request tokens. Each user can receive up to 0.1 0G token per day, which is sufficient for most testing needs.
 
-- If you require more than 0.1 0G token per day, please reach out in our vibrant [discord](https://discord.com/invite/0glabs) community to request additional tokens.
+- If you require more than 0.1 0G token per day, please reach out in our vibrant [discord](https://discord.gg/Mc6WUTe9Y8) community to request additional tokens.

@@ -89,7 +89,7 @@ Instead of sitting on one company's servers, files are stored by many independen
 
 ## Join the 0G community
 
-- [Discord](https://discord.gg/0gLabs): get help and talk to builders
+- [Discord](https://discord.gg/Mc6WUTe9Y8): get help and talk to builders
 - [X (Twitter)](https://x.com/0g_Labs): updates and announcements
 - [GitHub](https://github.com/0gfoundation/0g-foundation-doc): contribute to these docs
 

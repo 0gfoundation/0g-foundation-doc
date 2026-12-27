@@ -472,4 +472,4 @@ uint pendingWithdrawals = validator.withdrawCount();
 
 ---
 
-Need help? Join our [Discord](https://discord.gg/0glabs) for support.
+Need help? Join our [Discord](https://discord.gg/Mc6WUTe9Y8) for support.

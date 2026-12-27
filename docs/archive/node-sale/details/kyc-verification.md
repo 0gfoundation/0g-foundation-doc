@@ -412,7 +412,7 @@ If your KYC application is rejected, check your email for specific rejection rea
 
 ## Need Help?
 
-**Discord Community:** Join our [Discord](https://discord.gg/0glabs) for peer support and quick answers from the team.
+**Discord Community:** Join our [Discord](https://discord.gg/Mc6WUTe9Y8) for peer support and quick answers from the team.
 
 **Support:** Contact us on Discord with screenshots and clear steps to reproduce any issues.
 

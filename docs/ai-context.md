@@ -715,12 +715,12 @@ await window.ethereum.request({
 - **Documentation**: https://docs.0gfoundation.ai
 - **Website**: https://0g.ai
 - **GitHub**: https://github.com/0gfoundation
-- **Discord**: https://discord.gg/0gLabs
+- **Discord**: https://discord.gg/Mc6WUTe9Y8
 - **Twitter/X**: https://x.com/0g_Labs
 
 ### Getting Help
 - Documentation: [https://docs.0gfoundation.ai/developer-hub/getting-started](https://docs.0gfoundation.ai/developer-hub/getting-started)
-- Discord Developer Channel: https://discord.gg/0gLabs
+- Discord Developer Channel: https://discord.gg/Mc6WUTe9Y8
 - GitHub Issues: Create issues in respective repositories
 
 ## Vision & Mission
